@@ -1,0 +1,11 @@
+{
+  "path": "thailand/national/caselaw",
+  "name": "Thailand: case law",
+  "language": "th",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "th/national/caselaw",
+  "coverage": "725 decisions and orders of the Constitutional Court of Thailand, one file and one commit each, dated the day of the decision",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
